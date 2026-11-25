@@ -22,6 +22,10 @@ const CONTENT = {
     url: "https://lucietherapy.com",
     // The first language is the default one, served at lucietherapy.com/
     languages: ["en", "fr"],
+    // Visitor statistics with GoatCounter (goatcounter.com). Put the code you
+    // chose when signing up, e.g. "lucietherapy" for lucietherapy.goatcounter.com.
+    // Leave "" to turn statistics off.
+    goatcounter: "lucietherapy",
   },
 
   person: {
