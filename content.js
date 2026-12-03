@@ -227,11 +227,11 @@ const CONTENT = {
         en: "Individual therapy session",
         fr: "Séance individuelle de thérapie",
       },
-      price: { en: "50min - £90", fr: "50min - 100€" },
+      price: { en: "50min - £90", fr: "50min - £90" },
     },
     supervision: {
       title: { en: "Clinical Supervision", fr: "Séance de supervision" },
-      price: { en: "50min - £90*", fr: "50min - 100€*" },
+      price: { en: "50min - £90*", fr: "50min - £90*" },
       note: {
         en: "*£60 for trainees and members of the AFTCC",
         fr: "*70€ pour les étudiants et membres de l'AFTCC",
